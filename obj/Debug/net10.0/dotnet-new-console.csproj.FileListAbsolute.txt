@@ -1,0 +1,14 @@
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/bin/Debug/net10.0/dotnet-new-console
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/bin/Debug/net10.0/dotnet-new-console.deps.json
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/bin/Debug/net10.0/dotnet-new-console.runtimeconfig.json
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/bin/Debug/net10.0/dotnet-new-console.dll
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/bin/Debug/net10.0/dotnet-new-console.pdb
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/obj/Debug/net10.0/dotnet-new-console.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/obj/Debug/net10.0/dotnet-new-console.AssemblyInfoInputs.cache
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/obj/Debug/net10.0/dotnet-new-console.AssemblyInfo.cs
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/obj/Debug/net10.0/dotnet-new-console.csproj.CoreCompileInputs.cache
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/obj/Debug/net10.0/dotnet-new-console.dll
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/obj/Debug/net10.0/refint/dotnet-new-console.dll
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/obj/Debug/net10.0/dotnet-new-console.pdb
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/obj/Debug/net10.0/dotnet-new-console.genruntimeconfig.cache
+/Users/shamaayil/Documents/rq_projects/dotnet-new-console/obj/Debug/net10.0/ref/dotnet-new-console.dll
