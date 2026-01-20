@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Inventory.Api/Inventory.Api.csproj" />
+  <Project Path="Inventory.Domain/Inventory.Domain.csproj" />
+  <Project Path="Inventory.Services/Inventory.Services.csproj" />
+</Solution>
